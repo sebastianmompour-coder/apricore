@@ -9,6 +9,11 @@ backward-incompatible ways between minor versions.
 
 ## [Unreleased]
 
+### Fixed
+
+- The site footer no longer links to the Imprint and Privacy pages, which were
+  removed on 2026-06-21 (#7); their template override had been left behind.
+
 ## [0.1.4] - 2026-06-16
 
 ### Added
